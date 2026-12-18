@@ -271,7 +271,7 @@ Point your agent at the repo and it has the same context the maintainer has. Poi
 
 ## Running the test suite
 
-The suite is Pest v4 and needs no network: it starts PHP's built-in web server on a free local port and drives real transfers to it through the socket API, `curlSocketStream()` and `stream_select()`. It runs on Linux and macOS. Build the module in the clone, then point `php` at it:
+The suite is Pest v5 and needs no network: it starts PHP's built-in web server on a free local port and drives real transfers to it through the socket API, `curlSocketStream()` and `stream_select()`. It runs on Linux and macOS. Build the module in the clone, then point `php` at it:
 
 ```bash
 git clone https://github.com/php-io-extensions/multicurl.git

@@ -48,7 +48,7 @@ To clean an in-place build, use `make distclean` and `git clean -fdX -e '!vendor
 
 # Test
 
-Pest v4, no network: `tests/Pest.php` starts PHP's built-in server on `tests/fixtures` at a free port and drives transfers through the socket API, `curlSocketStream()` and `stream_select()`.
+Pest v5, no network: `tests/Pest.php` starts PHP's built-in server on `tests/fixtures` at a free port and drives transfers through the socket API, `curlSocketStream()` and `stream_select()`.
 
 ```bash
 composer install
@@ -68,7 +68,7 @@ All four builds compile with no warnings and link no libcurl.
 
 # CI
 
-`ubuntu-24.04` and `macos-15` × PHP `8.4`, `8.5` × `nts`, `zts` with `shivammathur/setup-php`. Steps: libcurl headers, phpize/configure/make in the root, load check with `php -n -d extension=…` (adding `-d extension=curl` where curl is shared), `--ri multicurl`, then `composer install` and Pest.[^ci]
+`ubuntu-24.04` and `macos-15` × PHP `8.4`, `8.5`, `8.6` × `nts`, `zts` with `shivammathur/setup-php`. Steps: libcurl headers, phpize/configure/make in the root, load check with `php -n -d extension=…` (adding `-d extension=curl` where curl is shared), `--ri multicurl`, then `composer install` and Pest.[^ci]
 
 # Installer
 

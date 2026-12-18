@@ -4,7 +4,7 @@
 extern zend_module_entry multicurl_module_entry;
 #define phpext_multicurl_ptr &multicurl_module_entry
 
-#define PHP_MULTICURL_VERSION "0.11.1"
+#define PHP_MULTICURL_VERSION "0.12.0"
 
 #if defined(ZTS) && defined(COMPILE_DL_MULTICURL)
 ZEND_TSRMLS_CACHE_EXTERN()

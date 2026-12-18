@@ -13,7 +13,7 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-24.04, macos-15]
-        php: ['8.4', '8.5']
+        php: ['8.4', '8.5', '8.6']
         ts: [nts, zts]
 
     steps:
