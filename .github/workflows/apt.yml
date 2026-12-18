@@ -1,0 +1,22 @@
+# A pushed version tag asks the apt repository to build and publish that version.
+# APT_DISPATCH_TOKEN is an organization secret: a token that may write to php-io-extensions/apt.
+name: Publish to apt
+
+on:
+  push:
+    tags: ['v*']
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Ask the apt repository to build this tag
+        env:
+          GH_TOKEN: ${{ secrets.APT_DISPATCH_TOKEN }}
+          EXTENSION: ${{ github.event.repository.name }}
+          REF: ${{ github.ref_name }}
+        run: |
+          gh api "repos/${GITHUB_REPOSITORY_OWNER}/apt/dispatches" \
+            -f event_type=extension-tagged \
+            -f "client_payload[extension]=$EXTENSION" \
+            -f "client_payload[ref]=$REF"

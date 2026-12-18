@@ -1,5 +1,9 @@
 # Directory Update Log
 
+## 2026-12-18
+
+* **CI**: `.github/workflows/apt.yml` asks `php-io-extensions/apt` to build and publish a pushed `v*` tag.
+
 ## 2026-12-17
 
 * **Version**: 0.12.0 in `composer.json` and `PHP_MULTICURL_VERSION`; `ide/0.12.0/` replaces `ide/0.11.1/` (identical stub); CI builds and tests PHP 8.6 beside 8.4 and 8.5. No API or behaviour change.
